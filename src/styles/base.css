@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+body {
+  background-color: white;
+  color: rgb(15 23 42);
+  transition: colors 200ms;
+}
+
+:root[class~="dark"] body {
+  background-color: rgb(15 23 42);
+  color: rgb(241 245 249);
+}
+
+.container-app {
+  max-width: 80rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container-app {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-app {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
